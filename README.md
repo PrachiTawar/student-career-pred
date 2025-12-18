@@ -3,7 +3,7 @@ Student Career Prediction System
 A machine learning–based web application that predicts whether a student is likely to achieve career success based on academic performance and skill-related inputs. The application is built using Python and deployed as a live web app.
 
 Live Demo
-https://huggingface.co/spaces/Prach-404/Student-Career-Prediction/tree/main
+https://huggingface.co/spaces/Prach-404/Student-Career-Prediction
 
 Project Overview
 This project uses a trained machine learning model to analyze student attributes such as marks and skills and predict the likelihood of career success. The model is integrated into an interactive web interface that allows users to input values and receive predictions in real time.
